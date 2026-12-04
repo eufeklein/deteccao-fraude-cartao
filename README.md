@@ -40,4 +40,6 @@ Além da comparação do baseline, Random Forest e XGBoost, o projeto inclui pip
 
 ## Como executar
 
-Abra `notebooks/deteccao_fraude_cartao.ipynb` no Google Colab e selecione **Executar tudo**. A primeira célula instala XGBoost, SHAP e imbalanced-learn. É necessária conexão com a internet para carregar a base oficial. O treinamento e a busca de hiperparâmetros podem levar alguns minutos.
+Acesse o arquivo no Google Colab e selecione **Executar tudo**. A primeira célula instala XGBoost, SHAP e imbalanced-learn. É necessária conexão com a internet para carregar a base oficial. O treinamento e a busca de hiperparâmetros podem levar alguns minutos.
+
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](deteccao_fraude_cartao.ipynb)
